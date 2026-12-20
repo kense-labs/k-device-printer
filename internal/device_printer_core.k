@@ -1,4 +1,4 @@
-namespace core;
+namespace device_printer_core;
 
 import std;
 
