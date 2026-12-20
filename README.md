@@ -1,6 +1,6 @@
 # k-device-printer
 
-K1137 · 打印队列 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1137 · 打印队列 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 打印队列提交器，校验打印机在线、纸张余量足以覆盖总页数（页数*份数）与队列上限。
 
@@ -11,7 +11,7 @@ K1137 · 打印队列 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_printer;`：
 
 ```sh
-k add kense-labs/k-device-printer --version "^0.1.0"
+k add kense-labs/k-device-printer --version "^0.1.1"
 k lock
 k audit
 ```
