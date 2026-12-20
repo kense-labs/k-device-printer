@@ -1,0 +1,8 @@
+{
+  "scope": "打印队列提交器，校验打印机在线、纸张余量足以覆盖总页数（页数*份数）与队列上限。",
+  "domain": "打印机在线态、纸张余量与作业页数/份数共 36 组打印提交校验。",
+  "mutant": [
+    "    if total_pages > p.paper_sheets {",
+    "    if pages > p.paper_sheets {"
+  ]
+}
