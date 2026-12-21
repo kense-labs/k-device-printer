@@ -18,14 +18,14 @@ struct JobReceipt {
     sheets_used: i64  = 0,
 }
 
-fn printer_diagnostic(rc: i64) -> const u8[:] {
+inline fn printer_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "printer offline or invalid page/copy count"; }
     if rc == 2 { return "insufficient paper sheets for print job"; }
     return "printer spool queue full";
 }
 
-fn submit_job(p: Printer&, pages: i64, copies: i64) -> JobReceipt {
+inline fn submit_job(p: Printer&, pages: i64, copies: i64) -> JobReceipt {
     if !p.online || pages <= 0 || copies <= 0 {
         return JobReceipt { ok: false, rc: 1, .. };
     }
